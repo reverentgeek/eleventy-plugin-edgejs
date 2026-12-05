@@ -37,7 +37,7 @@
 	"homepage": "https://github.com/reverentgeek/eleventy-plugin-edgejs#readme",
 	"license": "MIT",
 	"dependencies": {
-		"edge.js": "^6.5.1"
+		"edge.js": "^6.5.2"
 	},
 	"peerDependencies": {
 		"@11ty/eleventy": "^3.0.0 || ^4.0.0"
